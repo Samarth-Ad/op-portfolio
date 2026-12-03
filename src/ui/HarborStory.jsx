@@ -1,0 +1,5 @@
+import React,{useEffect,useRef} from 'react';import {ArrowLeft,ArrowRight,Anchor,BookOpen} from 'lucide-react';import {exhibitsFor} from '../voyage/exhibits';
+export default function HarborStory({port,index,onSelect,onLeave}){
+ const entry=exhibitsFor(port),title=useRef(),item=entry[index]||entry[0];useEffect(()=>{title.current?.focus();const esc=e=>{if(e.key==='Escape')onLeave()};window.addEventListener('keydown',esc);return()=>window.removeEventListener('keydown',esc)},[port,onLeave]);
+ return <aside className="harbor-sheet" aria-label={port.name+' port visit'}><small><Anchor size={14}/> ASHORE · {port.tag}</small><h2 ref={title} tabIndex="-1">{port.name}.</h2><div className="exhibit-story"><h3>{item.title}</h3><div className="story" dangerouslySetInnerHTML={{__html:item.html}}/></div>{entry.length>1&&<div className="exhibit-tabs" aria-label="Port exhibits">{entry.map((e,i)=><button key={e.title} onClick={()=>onSelect(i)} aria-pressed={i===index} aria-label={'Read '+e.title}><BookOpen size={13}/> {i+1}</button>)}</div>}<button className="back-to-ship" onClick={onLeave}><ArrowLeft size={15}/> Return to the Sunny</button></aside>
+}

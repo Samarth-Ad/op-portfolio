@@ -1,0 +1,22 @@
+{
+  "name": "sunny-seas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test src/voyage/navigation.test.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.182.0",
+    "@react-three/fiber": "^9.0.0",
+    "@react-three/drei": "^10.0.0",
+    "lucide-react": "^0.560.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
