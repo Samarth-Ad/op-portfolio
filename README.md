@@ -17,7 +17,7 @@ Hold WASD or arrow keys to sail, or use the touch helm. Drag the sea to orbit. S
 - `src/scene/Ship.jsx` loads the local GLB through Drei, with vessel buoyancy, physically based materials and wood-grain detail.
 - `src/scene/islandGeometry.js` contains independent Water Seven, Dressrosa, Zunesha, Thriller Bark and Whole Cake Island factories. `Island.jsx` batches their triangles into vertex-colored, shadow-receiving meshes. `Scenery.jsx` adds port signs, waterfalls, trees, cloud banks and distant cliffs.
 - `src/scene/HarborExhibits.jsx` places interactive port records beside the landing. `src/ui/HarborStory.jsx` provides their keyboard-readable counterpart.
-- `src/voyage/ports.js` contains the verified résumé content, coordinates, and landing radii. `navigation.js` implements sailing and docking independently of React or the renderer.
+- `src/voyage/ports.js` contains the harbor exhibits, coordinates, and landing radii. The one page portfolio shares project descriptions with the exhibits through `src/voyage/projectDetails.js`. `navigation.js` implements sailing and docking independently of React or the renderer.
 
 ## Ship and asset provenance
 
@@ -43,3 +43,11 @@ The project runs in WSL, so its private 172.x address is not a phone URL. Connec
 2. In Windows PowerShell, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "\\wsl$\Ubuntu-24.04\home\samarth\projects\portfolio\scripts\phone-preview.ps1"`.
 
 The second terminal prints a URL using the computer's current Wi-Fi address, such as `http://192.168.0.103:5173/`. Open that URL on the phone. The bridge forwards HTTP and Vite live reload to WSL. Restart it if the computer's Wi-Fi or WSL address changes. Windows Firewall must allow Node.js on the current network, and some guest or campus Wi-Fi networks isolate devices from each other.
+
+## Contact form and deployment
+
+Copy .env.example to .env for local development and set VITE_WEB3FORMS_ACCESS_KEY to the Web3Forms frontend access key. Local .env files are ignored by Git. The key is included in the browser bundle by Vite, so treat it as public.
+
+For the Git-connected Cloudflare Worker, open Workers & Pages, select the Worker, then go to Settings > Build > Build variables and secrets. Add VITE_WEB3FORMS_ACCESS_KEY with the same value, save, and trigger a new production build. A Worker runtime variable under Settings > Variables and Secrets does not supply Vite's build step. The contact form is submitted directly from the visitor's browser to Web3Forms; no Worker API route is needed.
+
+The resume file ID and derived download and preview links are in src/config/resume.js. The Google Drive file must be shared with visitors who have the link. If Google Drive does not start a direct download, visitors can use the Preview resume link.

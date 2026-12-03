@@ -17,3 +17,71 @@
 .work-projects .major-project{grid-column:1/-1;background:#e6eee7}.major-project details{margin:.7rem 0}.major-project summary{cursor:pointer;font-weight:650;padding:.5rem 0}.major-project h4{margin:1rem 0 .25rem}
 
 .portfolio-intro .profile-about{font:1rem/1.55 system-ui;color:#28494b;max-width:53ch;margin-top:.85rem}.portfolio-intro .profile-links{max-width:17rem;gap:.2rem 1rem}.profile-links .resume-download{background:#20524f;color:white;padding:.3rem .85rem;text-decoration:none;border-radius:4px}.voyage-resume{display:inline-flex;align-items:center;min-height:34px;pointer-events:auto;font-size:.79rem;text-decoration:underline;margin-top:.22rem}.work-projects summary{cursor:pointer;font-weight:650;padding:.55rem 0}.work-projects .workflow{padding:.65rem .85rem;border-left:3px solid #578275;background:#fff9eb}.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.5rem 0}.skills-grid dt{font-weight:700}.skills-grid dd{margin:.25rem 0;line-height:1.45}.credentials{margin:.5rem 0;padding-left:1.2rem;line-height:1.6}@media(max-width:800px){.portfolio-intro .profile-links{max-width:none;margin-top:.85rem}.skills-grid{grid-template-columns:1fr}}
+.resume-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.contact-section{border-top:1px solid #b9c5ba;margin-top:1.8rem;padding-top:1rem}
+.contact-section>p{margin:.35rem 0 1rem;color:#28494b}
+.contact-form{max-width:640px}
+.contact-fields{display:grid;gap:.4rem}
+.contact-fields label{font-weight:650;font-size:.9rem;margin-top:.55rem}
+.contact-fields input,.contact-fields textarea{width:100%;border:1px solid #a9b6a8;border-radius:4px;background:#fffdf7;color:#173e42;padding:.65rem .75rem;font:inherit}
+.contact-fields textarea{resize:vertical}
+.contact-fields input:focus-visible,.contact-fields textarea:focus-visible{outline:3px solid #db642e;outline-offset:2px}
+.contact-fields [aria-invalid=true]{border-color:#a83c27}
+.contact-error{color:#9a3726;font-size:.82rem}
+.contact-honeypot{display:none}
+.contact-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.contact-actions button{min-height:44px;border-radius:4px;background:#20524f;color:#fff;padding:.5rem 1rem;font-weight:650}
+.contact-actions button:hover:not(:disabled){background:#17423f}
+.contact-actions button:disabled{opacity:.65;cursor:wait}
+.contact-actions a{text-decoration:underline;text-underline-offset:4px}
+.contact-status{margin:.85rem 0 0}
+.contact-status[role=alert]{color:#9a3726}
+
+/* Keep the first decision visible before presenting the helm. */
+.app:not(.underway) :is(.tools,.course-panel,.mapbox,.touch,.desktop-help){display:none}
+.mast-meta,.portfolio-bar nav,.contact-dialog-bar{display:flex;align-items:center;gap:1rem}
+.contact-link,.contact-dialog-bar button{min-height:44px;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.mast .edition{display:inline}
+.intro{max-width:min(25rem,92%);padding:clamp(1rem,2vw,1.65rem)}
+.intro p{max-width:36ch;line-height:1.5;margin:.8rem 0}
+.intro-actions{flex-wrap:wrap}
+.intro .resume-actions{margin-top:.65rem}
+.contact-dialog{width:min(32rem,calc(100% - 2rem));max-height:90svh;overflow:auto;border:1px solid #8a9d90;border-top:4px solid #ad5134;border-radius:3px;background:#fcf7e9;color:#173e42;padding:0;box-shadow:0 16px 70px #102f3a45}
+.contact-dialog::backdrop{background:#132f38a8}
+.contact-dialog-bar{padding:.25rem 1.4rem;border-bottom:1px solid #c9cdbb;color:#405d54;font:600 .95rem Georgia,serif}
+.contact-dialog-bar svg{color:#ab4a30}
+.contact-dialog-bar button{margin-left:auto}
+.contact-dialog .contact-section{padding:1.25rem 1.4rem 1.5rem;margin:0;border:none}
+.contact-section h2{font:500 2.2rem Georgia,serif;margin:0}
+.portfolio-page{background:#f8f4e8}
+.portfolio-bar{background:#fcf9ef;border-top:4px solid #244e49}
+.portfolio-main{max-width:1180px}
+.portfolio-index{display:flex;gap:.3rem 1.45rem;flex-wrap:wrap;border-bottom:1px solid #b8c2af;padding:.5rem 0}
+.portfolio-index a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+.work-projects{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.work-projects article{background:#fcf9ee;border:1px solid #c4ccb9;border-top:4px solid #467465}
+.work-projects article:nth-child(2){background:#fcf9ee;border-top-color:#a65840}
+.work-projects article:nth-child(3){border-top-color:#928052}
+.work-projects article>div{margin-top:.7rem;border-top:1px solid #d4d8c8;gap:0 1rem}
+.work-projects li{margin:.55rem 0;line-height:1.45}
+.work-projects ul{padding-left:1.1rem}
+.portfolio-main h2[id]{scroll-margin-top:1rem}
+@media(max-width:900px){.work-projects{grid-template-columns:1fr}}
+@media(max-width:800px){
+ .mast{height:auto;min-height:58px;flex-wrap:wrap;gap:0 .85rem;padding:.3rem 4%}
+ .mast-meta{margin-left:auto;gap:.65rem}
+ .mast .edition{font-size:.63rem;padding:0;border:0}
+ .mast nav{width:100%;justify-content:space-between;border-top:1px solid #c8cebf}
+ .mast nav .work-nav{min-height:36px;font-size:.85rem}
+ .intro{top:4%;max-width:min(23rem,94%);padding:1rem;background:#fff7e6f0}
+ .intro p{font-size:.86rem}
+ .portfolio-bar{padding:.35rem 4%}
+ .portfolio-bar nav{gap:.7rem}
+ .portfolio-bar span{font-size:1.12rem}
+ .portfolio-index{gap:0 1rem}
+}
+@media(max-height:520px){.app:not(.underway) .stage{overflow:auto}.intro{position:relative;top:auto;left:auto;margin:.5rem 3%;width:fit-content}}
+
+.app:not(.underway) .loading{top:auto;bottom:3%;pointer-events:none;transform:translateX(-50%)}
+
+.intro-portrait { display: block; width: clamp(6rem, 17vmin, 10rem); max-width: 100%; height: auto; }

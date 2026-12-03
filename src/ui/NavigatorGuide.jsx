@@ -1,7 +1,7 @@
 import React,{useState,useRef} from 'react';
 const key='sunny-navigator-guide-v1';
 const tips=[
- ['At the helm','Hold ↑ to sail and ← or → to turn. Open the Log Pose to choose a destination.'],
+ ['At the helm','Choose Plot course to sail to the displayed island automatically. Use the arrows beside its name to pick a different destination.'],
  ['Read the Log Pose','The top needle points to your selected harbor. The other two point to the nearest alternatives. Open the Log Pose to see their names and plot a course.'],
  ['Come ashore','Slow down between the harbor buoys. Once the ship settles, choose Go ashore to open the island’s story.']
 ];
